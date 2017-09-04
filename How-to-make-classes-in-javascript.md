@@ -3,6 +3,7 @@
 * [More info about functions](https://www.w3schools.com/js/js_function_definition.asp)
 * [Anonymous functions](https://en.wikibooks.org/wiki/JavaScript/Anonymous_functions)
 * [Closures in JavaScript](http://www.javascriptkit.com/javatutors/closures.shtml)
+* [Classes and inheritance (new feature introduced in ECMA2015)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 
 #### My example:
 ```javascript
