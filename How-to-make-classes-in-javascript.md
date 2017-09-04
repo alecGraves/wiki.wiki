@@ -1,6 +1,7 @@
 ```javascript
 var globalVar = "myGlobalVar";
 
+//note: the () around the function is just to distinguish it from a normal declaration
 var Test = /**@class*/ (function () {
     function Test(){
         this._is = true;
@@ -12,7 +13,7 @@ var Test = /**@class*/ (function () {
     var privateFunc = function(){return false};
     var privateVar = false;
     return Test;
-}());
+}()); // the () after the function(){...} immediately calls it, and assigns Test constructor to test.
 
 var myTest = new Test();
 console.log(myTest._is);
