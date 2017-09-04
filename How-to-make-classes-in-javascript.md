@@ -1,3 +1,10 @@
+#### Some good resources:
+* [OOP and private members in JavaScript](http://www.crockford.com/javascript/private.html)
+* [More info about functions](https://www.w3schools.com/js/js_function_definition.asp)
+* [Anonymous functions](https://en.wikibooks.org/wiki/JavaScript/Anonymous_functions)
+* [Closures in JavaScript](http://www.javascriptkit.com/javatutors/closures.shtml)
+
+#### My example:
 ```javascript
 var globalVar = "myGlobalVar";
 
