@@ -2,6 +2,12 @@
 ### If using ubuntu
 
     echo "alias docker='sudo docker'" >> ~/.bash_aliases
+or 
+```bash
+sudo addgroup --system docker
+sudo adduser $USER docker
+newgrp docker
+```
 
 ### Start an interactive container for catkin-build
 
