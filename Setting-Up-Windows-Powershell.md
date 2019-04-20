@@ -23,10 +23,10 @@ New-Alias devn 'docker exec -it "xenial-main" bash'
 
 ```
 
-## Linux installation (debian)
+## Linux installation
 1. install ```snapd```
-    1. su
-    2. apt install snapd
+    1.  (debian) su
+    2.  (debian) apt install snapd
 2. ```sudo snap install powershell-preview --classic```
 3. ```pwsh```
 
