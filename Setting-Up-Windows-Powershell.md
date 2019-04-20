@@ -22,3 +22,15 @@ New-Alias dev 'docker start -i "xenial-main"'
 New-Alias devn 'docker exec -it "xenial-main" bash'
 
 ```
+
+## Linux installation (debian)
+1. install ```snapd```
+    1. su
+    2. apt install snapd
+2. ```sudo snap install powershell-preview --classic```
+3. ```pwsh```
+
+## Setting Environment Vars:
+```PowerShell
+$ENV:Var_Name="value"
+```
