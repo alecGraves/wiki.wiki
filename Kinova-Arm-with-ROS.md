@@ -71,7 +71,7 @@ roslaunch j2n7s300_moveit_config j2n7s300_demo.launch
     1. maximize the RVIZ window
     2. drag the target arrow to a new position
     3. select the planning tab on the bottom left
-    4. click plan and execute to move the arm
+    4. click plan and execute to move the arm to the new target
 
 ### Programatic (Python) Control
 This is trickier, but [this tutorial](https://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/move_group_python_interface/move_group_python_interface_tutorial.html) should provide enough information to make a simple movement program.
