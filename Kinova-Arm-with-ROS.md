@@ -58,8 +58,8 @@ sudo reboot # this restarts your computer
 ```bash
 roslaunch kinova_bringup kinova_robot.launch kinova_robotType:=j2n7s300
 ```
-    1. If the program crashes, check the robot is powered on, check the usb connection.
-    2. Unplug and restart the robot arm if the above step does not work.
+* If the program crashes, check the robot is powered on, check the usb connection.
+* Unplug and restart the robot arm if the above step does not work.
 
 
 2. Launch the kinova moveit gui demo in a new terminal
