@@ -1,5 +1,5 @@
 # What is this?
-* This is a guide for setting up ROS-based control of the Kinova arm (j2n7s300 in this case) from a blank Ubuntu installation
+* This is a guide for setting up ROS-based control of the Kinova arm (j2s7s300 in this case) from a blank Ubuntu installation
 
 # What are those boxes?
 * The grey boxes represent terminal commands.
@@ -56,7 +56,7 @@ sudo reboot # this restarts your computer
 
 1. Run the driver
 ```bash
-roslaunch kinova_bringup kinova_robot.launch kinova_robotType:=j2n7s300
+roslaunch kinova_bringup kinova_robot.launch kinova_robotType:=j2s7s300
 ```
 * If the program crashes, check the robot is powered on, check the usb connection.
 * Unplug and restart the robot arm if the above step does not work.
@@ -64,7 +64,7 @@ roslaunch kinova_bringup kinova_robot.launch kinova_robotType:=j2n7s300
 
 2. Launch the kinova moveit gui demo in a new terminal
 ```bash
-roslaunch j2n7s300_moveit_config j2n7s300_demo.launch
+roslaunch j2s7s300_moveit_config j2s7s300_demo.launch
 ```
 ### Manual Control
 1. Move the robot
