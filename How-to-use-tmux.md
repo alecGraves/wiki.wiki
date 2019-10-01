@@ -9,15 +9,24 @@ Basically it is a terminal window-manager that allows you to open multiple termi
 Pretty cool, right? I know! That is why I am making this super-useful guide of hotkeys and commands.
 
 ### Commands
-`tmux` open a new tmux sessions
+`tmux` open a new tmux session
 
 `tmux list-sessions` list active tmux sessions by number
 
 `tmux attach-session -t <number>` attach to a specific session number (ex. `tmux attach-session -t 0` attaches to session `0`).
 
+`exit` exit current tmux window
 
-`[ctrl + b] + [d]` (from tmux window) detach from current session
+`[ctrl + b] + d` detach from current session
 
-`[ctrl + b] + ["]` (from tmux window) split window horizontally |
+`[ctrl + b] + "` split window horizontally |
 
-`[ctrl + b] + [%]` (from tmux window) split window vertically -
+`[ctrl + b] + %` split window vertically -
+
+`[ctrl + b] + }` next split
+
+`[ctrl + b] + {` previous split
+
+`[ctrl + b] + c` new window
+
+`[ctrl + b] + <0-9>` swap to window # 0 - 9 (ex. `[ctrl + b] + 0` to swap to first window)
