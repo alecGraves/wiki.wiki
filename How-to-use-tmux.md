@@ -23,7 +23,7 @@ Pretty cool, right? I know! That is why I am making this super-useful guide of h
 
 `[ctrl + b] + %` split window vertically -
 
-`[ctrl + b] + [` enable scrolling mode (`q` to quit this mode)
+`[ctrl + b] + [` start scrolling (`q` to quit)
 
 `[ctrl + b] + }` next split
 
