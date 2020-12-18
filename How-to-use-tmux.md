@@ -29,4 +29,4 @@ Pretty cool, right? I know! That is why I am making this super-useful guide of h
 
 `[ctrl + b] + c` new window
 
-`[ctrl + b] + <0-9>` switch to window # 0 - 9 (ex. `[ctrl + b] + 0` to switch to first window)
+`[ctrl + b] + <0-9>` switch to window # 0 - 9 (ex. `[ctrl + b] + 0` to switch to the first window)
