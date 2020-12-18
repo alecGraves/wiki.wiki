@@ -21,7 +21,9 @@ Pretty cool, right? I know! That is why I am making this super-useful guide of h
 
 `[ctrl + b] + %` split window vertically -
 
-`[ctrl + b] + <arrow key>` switch to a different split
+`[ctrl + b] + <release> + <arrow key>` switch to a different split
+
+`<hold down> [ctrl + b] + <arrow key>` resize the current split
 
 `[ctrl + b] + [` start scrolling (`q` to quit)
 
