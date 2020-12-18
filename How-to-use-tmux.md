@@ -15,8 +15,6 @@ Pretty cool, right? I know! That is why I am making this super-useful guide of h
 
 `tmux attach-session -t <number>` attach to a specific session number (ex. `tmux attach-session -t 0` attaches to session `0`).
 
-`exit` exit current tmux window
-
 `[ctrl + b] + d` detach from current session
 
 `[ctrl + b] + "` split window horizontally |
