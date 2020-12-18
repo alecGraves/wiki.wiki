@@ -25,9 +25,7 @@ Pretty cool, right? I know! That is why I am making this super-useful guide of h
 
 `[ctrl + b] + [` start scrolling (`q` to quit)
 
-`[ctrl + b] + }` next split
-
-`[ctrl + b] + {` previous split
+`[ctrl + b] + <arrow key>` switch to a different split
 
 `[ctrl + b] + c` new window
 
