@@ -19,7 +19,7 @@ Welcome to the wiki wiki!
 >
 >It is nice to know the dictionary definition for the adjective "elegant" in the meaning "simple and surprisingly effective".
 
-[-Edsger W. Dijkstra, "On the Nature of Computing Science"](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD08xx/EWD896.html)
+[- Edsger W. Dijkstra, "On the Nature of Computing Science"](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD08xx/EWD896.html)
 
 > Ingenious ideas are simple. Ingenious software is simple. Simplicity is the heart of the Unix philosophy. The more code lines you have removed, the more progress you have made. As the number of lines of code in your software shrinks, the more skilled you have become and the less your software sucks.
 
