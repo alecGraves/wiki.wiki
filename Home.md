@@ -3,6 +3,10 @@ Welcome to the wiki wiki!
 
 # Quotes
 
+> The belief that complex systems require armies of designers and programmers is wrong. A system that is not understood in its entirety, or at least to a significant degree of detail by a single individual, should probably not be built.
+
+[- Niklaus Wirth, "A Plea for Lean Software"](https://cr.yp.to/bib/1995/wirth.pdf)
+
 >Syntax is complex. Data is simple.
 
 [- Rich Hickey, "Simple Made Easy"](https://youtu.be/SxdOUGdseq4)
