@@ -7,6 +7,10 @@ Welcome to the wiki wiki!
 
 [- Rich Hickey, "Simple Made Easy"](https://youtu.be/SxdOUGdseq4)
 
+> The price of reliability is the pursuit of utmost simplicity.
+
+[- C.A.R. Hoare, "The Emperor's Old Clothes"](https://dl.acm.org/doi/pdf/10.1145/358549.358561)
+
 > Any intelligent fool can make things bigger, more complex, and more violent. It takes a touch of genius—and a lot of courage to move in the opposite direction.
 
 [- E. F. Schumacher, "Small is Beautiful"](http://babel.hathitrust.org/cgi/pt?id=uc1.32106019678082;view=1up;seq=230)
