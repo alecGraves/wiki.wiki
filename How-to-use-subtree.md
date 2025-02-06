@@ -1,4 +1,3 @@
-# How to use `git subtree`
 ## What is `git subtree`?
 Subtree is used for vendoring external code into your project for building. It is an alternative to submodules which is less prone to breaking because it contains a complete copy of the source code of the submodule.
 
